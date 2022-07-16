@@ -3,7 +3,7 @@
 ## General info
 This project uses python3.7.<br/>
 
-## Setup on Raspberry PI (tested with Ubuntu 64-bit 22.04 LTS)
+## Setup on Linux x86 or on Raspberry PI (tested with Ubuntu 64-bit 22.04 LTS)
 
 ### Install apt packages
 ```
@@ -23,6 +23,11 @@ $ python3.7 -m venv pyvenv3.7
 $ source pyvenv3.7/bin/activate
 ```
 
+### Deactivate the virtual python environment (has to be activated if you want to start the voice assistant or install packages for the voice assistant!)
+```
+$ deactivate
+```
+
 ### Check Python version (should display Python 3.7.0) and upgrade pip
 ```
 $ python -V
@@ -36,7 +41,7 @@ $ source $HOME/.cargo/env
 $ pip install setuptools-rust 
 ```
 
-### Install Deepspeech from wheel
+### Install Deepspeech from wheel (skip if not on Raspberry Pi)
 ``` 
 $ wget https://github.com/mozilla/DeepSpeech/releases/download/v0.9.3/deepspeech-0.9.3-cp37-cp37m-linux_aarch64.whl 
 $ pip install deepspeech-0.9.3-cp37-cp37m-linux_aarch64.whl 
@@ -53,13 +58,13 @@ $ cd /voice_assistant_katja
 $ wget https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/de-aashishag-1-prune-kenlm.scorer
 ```
 
-### Download .pbmm file and move it to stt folder (only necessary if not on raspberry pi)
+### Download .pbmm file and move it to stt folder (skip if on Raspberry Pi)
 ```
 $ wget https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/model.pbmm
 $ mv <paht_to_.pbmm_file> voice_assistant_katja/_02_speech_to_text 
 ```
 
-### Copy .scorer file to raspberry pi
+### Copy .scorer file to Raspberry Pi (skip if not on Raspberry Pi)
 ```
 $ scp <path_to_.scorer_file> pi@<ip_address>:/home/pi/voice_assistant_katja/_02_speech_to_text
 ```
