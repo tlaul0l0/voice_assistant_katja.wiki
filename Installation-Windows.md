@@ -1,4 +1,4 @@
-Assumes an installed Python 3.7 version.
+Assumes an installed Python 3.7 version and VLC media player.
 
 ### Clone Repository
 ``` 
@@ -25,4 +25,14 @@ $ python -m pip install --upgrade pip
 ### Install pip packages
 ``` 
 $ pip install -r .\pip_requirements.txt
+``` 
+
+### Install SnipsNLU language package de
+``` 
+$ python -m snips_nlu download de
+``` 
+
+### Start the voice assistant
+``` 
+$ python .\voice_assistant_main.py
 ``` 
