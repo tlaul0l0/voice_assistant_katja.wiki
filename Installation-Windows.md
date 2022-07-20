@@ -32,6 +32,30 @@ $ pip install -r .\pip_requirements.txt
 $ python -m snips_nlu download de
 ``` 
 
+### Download .scorer file and move it to folder _02_speech_to_text
+```
+$ https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/de-aashishag-1-prune-kenlm.scorer
+```
+
+### Download .pbmm file and move it to folder _02_speech_to_text
+```
+$ https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/model.pbmm
+```
+
+### Create picovoice.key file in folder _01_wake_word_detection
+``` 
+$ insert key from picovoice console: https://console.picovoice.ai/login
+``` 
+
+### Create telegram_bot.key file in folder _04_dialog_manager/manual_learning and add telegram_bot.key file
+``` 
+``` 
+
+### Run setup_cronjob.py to setup cronjob for mensa skill
+``` 
+$ python .\setup_cronjob.py
+``` 
+
 ### Start the voice assistant
 ``` 
 $ python .\voice_assistant_main.py
