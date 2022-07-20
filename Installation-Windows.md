@@ -52,7 +52,7 @@ $ https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/model.pbmm
 $ insert key from picovoice console: https://console.picovoice.ai/login
 ``` 
 
-### Create telegram_bot.key file in folder _04_dialog_manager/manual_learning and add telegram_bot.key file
+### Create telegram_bot.key file in folder _04_dialog_manager/manual_learning and insert telegram_bot.key
 
 ### Run setup_cronjob.py to setup cronjob for mensa skill
 ``` 
