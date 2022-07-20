@@ -1,4 +1,4 @@
-Assumes an installed Python 3.7 version and VLC media player.
+Requires Python 3.7, NPM and VLC media player.
 
 ### Clone Repository
 ``` 
@@ -32,6 +32,11 @@ $ pip install -r .\pip_requirements.txt
 $ python -m snips_nlu download de
 ``` 
 
+### Install Node packages
+``` 
+$ npm install axios cheerio
+``` 
+
 ### Download .scorer file and move it to folder _02_speech_to_text
 ```
 $ https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/de-aashishag-1-prune-kenlm.scorer
@@ -48,8 +53,6 @@ $ insert key from picovoice console: https://console.picovoice.ai/login
 ``` 
 
 ### Create telegram_bot.key file in folder _04_dialog_manager/manual_learning and add telegram_bot.key file
-``` 
-``` 
 
 ### Run setup_cronjob.py to setup cronjob for mensa skill
 ``` 
