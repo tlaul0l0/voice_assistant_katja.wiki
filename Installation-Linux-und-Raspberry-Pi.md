@@ -65,11 +65,6 @@ $ wget https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/model.pbmm
 $ mv <path_to_.pbmm_file> voice_assistant_katja/_02_speech_to_text 
 ```
 
-### Copy .scorer file to Raspberry Pi (skip if not on Raspberry Pi)
-```
-$ scp <path_to_.scorer_file> pi@<ip_address>:/home/pi/voice_assistant_katja/_02_speech_to_text
-```
-
 ### Install pip packages
 ``` 
 $ pip install -r pip_requirements.txt
