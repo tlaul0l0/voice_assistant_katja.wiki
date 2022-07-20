@@ -54,9 +54,9 @@ $ insert key from picovoice console: https://console.picovoice.ai/login
 
 ### Create telegram_bot.key file in folder _04_dialog_manager/manual_learning and insert telegram_bot.key
 
-### Run setup_cronjob.py to setup cronjob for mensa skill
+### Run the mensa_data_parser.py script to get the latest menu
 ``` 
-$ python .\setup_cronjob.py
+$ python .\_04_dialog_manager\mensa_parser\mensa_data_requester.py
 ``` 
 
 ### Start the voice assistant
