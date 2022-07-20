@@ -53,15 +53,16 @@ $ clone https://github.com/tlau10/voice_assistant_katja.git
 $ cd /voice_assistant_katja
 ``` 
 
-### Download .scorer file
+### Download .scorer file and move it to stt folder
 ```
 $ wget https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/de-aashishag-1-prune-kenlm.scorer
+$ mv <path_to_.scorer_file> voice_assistant_katja/_02_speech_to_text
 ```
 
 ### Download .pbmm file and move it to stt folder (skip if on Raspberry Pi)
 ```
 $ wget https://coqui.gateway.scarf.sh/german/AASHISHAG/v0.9.0/model.pbmm
-$ mv <paht_to_.pbmm_file> voice_assistant_katja/_02_speech_to_text 
+$ mv <path_to_.pbmm_file> voice_assistant_katja/_02_speech_to_text 
 ```
 
 ### Copy .scorer file to Raspberry Pi (skip if not on Raspberry Pi)
